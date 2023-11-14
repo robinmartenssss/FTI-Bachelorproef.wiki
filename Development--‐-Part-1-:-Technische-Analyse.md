@@ -1,11 +1,11 @@
 # Technische analyse: 
 
 ## Bewegingssensoren : _Rain Room - Random International_
-<img width="185" alt="Screenshot 2023-11-12 at 22 53 34" src="https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/03b6a2a0-c085-4c89-beff-db4682e2b42e">
-<img width="350" alt="Screenshot 2023-11-12 at 22 53 17" src="https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/4eed2866-f732-4dc8-8f1a-05e96a8e4b93">
+<img width="205" alt="Screenshot 2023-11-12 at 22 53 34" src="https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/03b6a2a0-c085-4c89-beff-db4682e2b42e">
+<img width="370" alt="Screenshot 2023-11-12 at 22 53 17" src="https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/4eed2866-f732-4dc8-8f1a-05e96a8e4b93">
 
-<img width="265" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/985e0484-841d-4991-9cc3-19dacfe70646">
-<img width="265" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/2d1c5637-2d12-4368-94e5-50eaca3442f8">
+<img width="285" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/985e0484-841d-4991-9cc3-19dacfe70646">
+<img width="285" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/2d1c5637-2d12-4368-94e5-50eaca3442f8">
 
 
 **Dieptesensoren:** 
@@ -21,10 +21,10 @@ Infraroodtechnologie kan worden gebruikt om de aanwezigheid van objecten of mens
 
 
 
-<img width="245" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/cd77c8d6-5959-4f07-8976-ee66e6944b3b">
-<img width="163" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/6dc155d2-cecc-4649-a341-11e4d6e71761">
-<img width="290" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/5112bf14-1b73-4391-8656-fbfe8198503b">
-<img width="290" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/00379e90-5277-4e66-8863-3b8c2764deb5">
+<img width="265" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/cd77c8d6-5959-4f07-8976-ee66e6944b3b">
+<img width="183" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/6dc155d2-cecc-4649-a341-11e4d6e71761">
+<img width="310" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/5112bf14-1b73-4391-8656-fbfe8198503b">
+<img width="310" src= "https://github.com/robinmartenssss/FTI-Bachelorproef/assets/56584309/00379e90-5277-4e66-8863-3b8c2764deb5">
 
 3D-mapping of Projection Mapping: Deze techniek omvat het projecteren van beelden en animaties op driedimensionale oppervlakken, zoals gebouwen of sculpturen. Door de projectie nauwkeurig aan te passen aan de vorm van het object, ontstaat de illusie van bewegende vormen die zich aanpassen aan de architectuur. (Zelfde als projectweek - Belfort)
 
