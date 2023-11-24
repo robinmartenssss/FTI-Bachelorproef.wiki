@@ -51,4 +51,16 @@
 - Niceto teach people about code!
 
 
+## Feedback leerkrachten
+- Projection wireframes how are we going to do this
+- estimated cost for screen maybe
+- estimated cost for the pc and toetsenbord etc..
+- remote access -> teamviewer
+- Rent stuff -> Don’t need to buy stuff -> Don’t take back on the price 
+- Think big -> smaller later
+- Test with bolderplate code
+- AR 
+- Testing moments -> Explain all the things you researched from other perspectives like design en research. 
+
+
 
