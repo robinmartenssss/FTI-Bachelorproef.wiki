@@ -1,4 +1,4 @@
-# Development - Part 2 : Tech stacks
+# Development - Part 3 : Tech stacks
 
 ## CodeQuest Kortrijk: De Programmerende Avonturier
 
